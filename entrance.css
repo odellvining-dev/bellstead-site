@@ -178,3 +178,21 @@ body:has(.bsi) { background: #08090b; }
   .bsi .top, .bsi .evidence-head, .bsi .evidence-head button, .bsi .entrance .foot { font-size: 11px; }
   .bsi .evidence-band .state span { font-size: 10.5px; }
 }
+/* Front page on a computer: the name sits high, with a wide open space above the data. */
+@media (min-width: 761px) {
+  .bsi .center { justify-content: flex-start; padding-block: clamp(8px, 4.5svh, 60px) clamp(24px, 21svh, 260px); }
+}
+@media (min-width: 900px) {
+  /* Source, crisis line and methodology share one row, which gives the open space more room. */
+  .bsi .entrance { position: relative; }
+  .bsi .entrance .foot { min-height: 38px; align-items: center; }
+  .bsi .entrance .crisis { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); line-height: 38px; padding: 0; border: 0; white-space: nowrap; }
+}
+@media (min-width: 761px) and (max-height: 700px) {
+  .bsi svg.mark { width: 140px; margin-bottom: 4px; }
+  .bsi h1 { font-size: clamp(36px, 8svh, 56px); }
+  .bsi .center { padding-block: 6px clamp(24px, 16svh, 110px); }
+}
+@media (min-width: 761px) and (min-height: 900px) { .bsi .center { padding-top: 9svh; } }
+@media (min-width: 761px) and (min-height: 1050px) { .bsi .center { padding-top: 13svh; } }
+@media (max-width: 760px) and (min-height: 640px) { .bsi .center { justify-content: flex-start; padding-top: 7svh; } }

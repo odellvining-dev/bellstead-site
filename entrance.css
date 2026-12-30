@@ -283,3 +283,36 @@ body:has(.bsi) { background: #070b10; }
 @media (max-width: 760px) { .bsi .top span, .bsi .top a { white-space: nowrap; } }
 @media (max-width: 380px) { .bsi .top { font-size: 9.5px; letter-spacing: .03em; } .bsi .top-links { gap: 12px; } .bsi .funnel button, .bsi .funnel button:first-child { padding: 14px 9px; } .bsi .funnel { grid-template-columns: repeat(3, minmax(0, 1fr)); } .bsi .funnel span { overflow-wrap: anywhere; } }
 .bsi .metric-number { padding-right: .08em; letter-spacing: -.02em; }
+
+/* Front page v3.1 (owner-approved centered layout, 2026-12-30). Everything in the hero sits on one centerline.
+   Wide letter spacing leaves a gap after the last letter; an equal indent before the first letter cancels it. */
+.bsi h1 { padding-left: 0; text-indent: .115em; }
+.bsi h1 .index-word { padding-left: 0; text-indent: .58em; }
+.bsi .enter { letter-spacing: .24em; text-indent: .24em; padding-inline: 20px; }
+@media (min-width: 761px) { .bsi h1 { padding-left: 0; text-indent: .17em; } }
+/* Computers: the arch keeps its true proportions (its own wider art, never stretched) and its apex is the middle of the picture. */
+@media (min-width: 761px) and (min-aspect-ratio: 5/4) {
+  .bsi .center { background: linear-gradient(0deg, #0b131c, #0b131c00 11%, transparent 85%, #080f1755), url("img/midnight/landing-desktop-wide.webp") center bottom / cover no-repeat; padding-top: clamp(30px, 4.6svh, 72px); }
+  .bsi .entrance { background: #0b131c; }
+  .bsi h1 { font-size: clamp(36px, min(4.65vw, 8.25svh), 112px); }
+  .bsi svg.mark { width: clamp(140px, min(13.5vw, 24svh), 320px); }
+  .bsi .index-word { font-size: clamp(14px, min(1.5vw, 2.4svh), 27px); }
+  .bsi .top { padding-inline: clamp(24px, 4vw, 120px); }
+  .bsi .entrance .ticker-section { margin-inline: clamp(24px, 4vw, 120px); }
+  .bsi .entrance .evidence-head, .bsi .entrance .foot { padding-inline: clamp(14px, 1.6vw, 36px); }
+  .bsi .entrance .metric { padding-left: clamp(14px, 1.6vw, 36px); }
+}
+/* Phones: the arch opens below the header and the name uses the room it has. */
+@media (max-width: 760px) {
+  .bsi h1 { font-size: clamp(36px, 12.2vw, 62px); text-indent: .065em; margin-bottom: 14px; }
+  .bsi .index-word { font-size: 16px; margin-top: 12px; }
+  .bsi svg.mark { margin-bottom: 14px; }
+  .bsi .tagline { font-size: 20px; margin-bottom: 18px; }
+  .bsi .mission { font-size: 21px; margin-top: 20px; }
+  .bsi .center { justify-content: flex-start; padding-top: clamp(64px, 14.5svh, 150px); background: linear-gradient(180deg, #060c13 26px, transparent 84px, transparent 82%, #080f17), url("img/midnight/landing-mobile.webp") center 26px / 118% auto no-repeat #060c13; }
+}
+@media (max-width: 760px) and (max-height: 620px) {
+  .bsi .center { padding-top: 58px; padding-bottom: 24px; }
+  .bsi .tagline { font-size: 17px; margin-bottom: 12px; }
+  .bsi .mission { font-size: 18px; margin-top: 12px; }
+}

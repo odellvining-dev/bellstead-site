@@ -316,3 +316,19 @@ body:has(.bsi) { background: #070b10; }
   .bsi .tagline { font-size: 17px; margin-bottom: 12px; }
   .bsi .mission { font-size: 18px; margin-top: 12px; }
 }
+
+/* Families audio experience */
+.bsi .intro-row{margin-top:18px}.bsi .intro-text{max-width:620px;margin:14px auto 0;font:400 20px/1.5 Georgia,serif;color:#dfe5ec}
+.bsi .stop-fixed{position:fixed;left:0;right:0;margin-inline:auto;width:max-content;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;min-width:140px;min-height:52px;font-size:16px;letter-spacing:.08em}
+.bsi .stop-fixed[hidden]{display:none}
+.bsi #chaos-view .stop-big{opacity:0;transform:scale(.9);transition:opacity .8s ease,transform .8s ease;pointer-events:none;min-width:200px;min-height:60px;font-size:20px}
+.bsi #chaos-view.dense .stop-big{opacity:1;transform:none;pointer-events:auto}
+.bsi .audio-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;margin:18px 0 6px}.bsi .audio-bar[hidden]{display:none}.bsi .audio-bar.chaos #play-pause,.bsi .audio-bar.chaos #replay{display:none}
+.bsi .vol{display:flex;gap:8px;align-items:center;font-size:13px;color:#b9c4ce}.bsi .vol input{width:120px;accent-color:#89c8ed}
+.bsi .family-status{min-height:1.4em;font-size:13px;color:#b9c4ce;margin:6px 0 0;text-align:center}
+.bsi #answer-sources{list-style:none;margin:6px 0 0;padding:0}.bsi #answer-sources li{margin:4px 0;font-size:14px}.bsi #answer-sources a{color:#89c8ed;text-decoration:underline;text-underline-offset:3px}
+.bsi .fam-note{max-width:640px;margin:18px auto}
+.bsi #family-stage{padding-bottom:84px}
+@media(prefers-reduced-motion:reduce){.bsi #chaos-view .stop-big{transition:none}}
+
+.bsi .stop-fixed.covered{visibility:hidden}.bsi #answer-sources-wrap{margin-top:16px}

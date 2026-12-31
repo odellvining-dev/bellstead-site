@@ -342,3 +342,13 @@ body:has(.bsi) { background: #070b10; }
 .bsi #noise-field{min-height:clamp(250px,calc(100vh - 480px),460px)}
 .bsi .site-page:has(.stop-fixed:not([hidden])) .page-foot{margin-top:96px}
 @media(max-width:600px){.bsi #noise-field{min-height:clamp(180px,calc(100vh - 600px),460px)}}
+
+/* Public information pages: preserve entrance and ticker; improve readable hierarchy. */
+@media screen {
+  .bsi .site-page .page-inner h2 { font-size:clamp(2.3rem,4.6vw,4rem); line-height:1.1; }
+  .bsi .site-page .page-inner > .lead { max-width:72ch; }
+  .bsi .site-page .tool-card { min-width:0; align-content:start; }
+  .bsi .site-page .tool-card span { font-size:1rem; line-height:1.5; }
+  .bsi .site-page .tool-card img { align-self:start; }
+  .bsi .site-page table { font-variant-numeric:tabular-nums; }
+}

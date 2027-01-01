@@ -158,6 +158,7 @@ body:has(.bsi) { background: #070c11; }
 .bsi [data-tool="folding-in"] { --jewel: #2773a5 !important; --jewel-mid: #184b6d !important; --jewel-dk: #0e2b3f !important; --jewel-light: #afd8f4 !important; }
 .bsi [data-tool="fact-sprints"] { --jewel: #2680a1 !important; --jewel-mid: #175369 !important; --jewel-dk: #0d2e3b !important; --jewel-light: #afe1f4 !important; }
 .bsi [data-tool="mixed-practice"] { --jewel: #2864a9 !important; --jewel-mid: #194271 !important; --jewel-dk: #0f2743 !important; --jewel-light: #afcff4 !important; }
+.bsi [data-tool="word-problems"] { --jewel: #2a5ca0 !important; --jewel-mid: #183a66 !important; --jewel-dk: #0d2040 !important; --jewel-light: #afc8f4 !important; }
 .bsi [data-tool="worked-examples"] { --jewel: #25519d !important; --jewel-mid: #163364 !important; --jewel-dk: #0c1b36 !important; --jewel-light: #afc8f4 !important; }
 .bsi [data-tool="word-parts"] { --jewel: #308868 !important; --jewel-mid: #1c5440 !important; --jewel-dk: #0e2a20 !important; --jewel-light: #aff4da !important; }
 .bsi [data-tool="reading-lessons"] { --jewel: #2d8075 !important; --jewel-mid: #194c46 !important; --jewel-dk: #0b221f !important; --jewel-light: #aff4ea !important; }

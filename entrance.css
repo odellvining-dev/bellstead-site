@@ -376,6 +376,8 @@ body:has(.bsi) { background: #070b10; }
 .bsi .tool-about dd { margin:0 0 12px; font-size:1rem; line-height:1.5; color:#eef3f7; }
 .bsi .tool-about .action { display:inline-flex; align-items:center; min-height:44px; }
 .bsi ul.tools-list:has(details[open]) { align-items:start; }
-.bsi [data-tool="maze"], .bsi [data-tool="reading-lessons"] { --jewel:#2f8577 !important; --jewel-mid:#17584f !important; --jewel-dk:#0a2d2a !important; }
-.bsi [data-tool="repeated-reading"] { --jewel:#3067aa !important; --jewel-mid:#154277 !important; --jewel-dk:#0b233f !important; }
-.bsi [data-tool="small-steps"] { --jewel:#4d7a4a !important; --jewel-mid:#2d5230 !important; --jewel-dk:#152a19 !important; }
+.bsi [data-tool="maze"] { --jewel: #2d7955 !important; --jewel-mid: #17452f !important; --jewel-dk: #0c2519 !important; --jewel-light: #b8e7b9 !important; }
+.bsi [data-tool="reading-lessons"] { --jewel: #267f78 !important; --jewel-mid: #174a46 !important; --jewel-dk: #0c2826 !important; --jewel-light: #aee4d9 !important; }
+.bsi [data-tool="repeated-reading"] { --jewel: #2b64a3 !important; --jewel-mid: #193c61 !important; --jewel-dk: #0d2135 !important; --jewel-light: #a8d7ff !important; }
+.bsi [data-tool="small-steps"] { --jewel: #c38b2a !important; --jewel-mid: #4f3b18 !important; --jewel-dk: #2b200d !important; --jewel-light: #f5d38d !important; }
+.bsi [data-tool="reset"] { --jewel: #3088a4 !important; --jewel-mid: #18465f !important; --jewel-dk: #0d2634 !important; --jewel-light: #ade2f4 !important; }

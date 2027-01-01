@@ -352,3 +352,9 @@ body:has(.bsi) { background: #070b10; }
   .bsi .site-page .tool-card img { align-self:start; }
   .bsi .site-page table { font-variant-numeric:tabular-nums; }
 }
+
+/* Owner live review: strengthen the existing bell curve without changing its shape,
+   position, responsive size, wordmark or blue point coordinates. */
+.bsi svg.mark path[stroke] {stroke-width:5.4;stroke-linecap:round;stroke-linejoin:round;}
+.bsi svg.mark circle {r:6px;}
+.bsi svg.mark {filter:drop-shadow(0 2px 3px #07121b99);}

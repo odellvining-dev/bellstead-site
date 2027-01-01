@@ -154,6 +154,26 @@ body:has(.bsi) { background: #070c11; }
 .bsi .action.primary:hover { background: #d4dbe4; }
 .bsi .tool-group { font: 400 24px Georgia, serif; margin: 34px 0 10px; }
 .bsi ul.tools-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid #384754; }
+/* One color family for each need group (same colors as the app). */
+.bsi [data-tool="folding-in"] { --jewel: #2773a5 !important; --jewel-mid: #184b6d !important; --jewel-dk: #0e2b3f !important; --jewel-light: #afd8f4 !important; }
+.bsi [data-tool="fact-sprints"] { --jewel: #2680a1 !important; --jewel-mid: #175369 !important; --jewel-dk: #0d2e3b !important; --jewel-light: #afe1f4 !important; }
+.bsi [data-tool="mixed-practice"] { --jewel: #2864a9 !important; --jewel-mid: #194271 !important; --jewel-dk: #0f2743 !important; --jewel-light: #afcff4 !important; }
+.bsi [data-tool="worked-examples"] { --jewel: #25519d !important; --jewel-mid: #163364 !important; --jewel-dk: #0c1b36 !important; --jewel-light: #afc8f4 !important; }
+.bsi [data-tool="word-parts"] { --jewel: #308868 !important; --jewel-mid: #1c5440 !important; --jewel-dk: #0e2a20 !important; --jewel-light: #aff4da !important; }
+.bsi [data-tool="reading-lessons"] { --jewel: #2d8075 !important; --jewel-mid: #194c46 !important; --jewel-dk: #0b221f !important; --jewel-light: #aff4ea !important; }
+.bsi [data-tool="maze"] { --jewel: #328f58 !important; --jewel-mid: #1f5c37 !important; --jewel-dk: #11321e !important; --jewel-light: #aff4ca !important; }
+.bsi [data-tool="repeated-reading"] { --jewel: #2c777d !important; --jewel-mid: #184549 !important; --jewel-dk: #0a1d1f !important; --jewel-light: #afeff4 !important; }
+.bsi [data-tool="reading-cards"] { --jewel: #308841 !important; --jewel-mid: #1c5427 !important; --jewel-dk: #0e2a14 !important; --jewel-light: #aff4bc !important; }
+.bsi [data-tool="recall"] { --jewel: #883041 !important; --jewel-mid: #541c27 !important; --jewel-dk: #2a0e14 !important; --jewel-light: #f4afbc !important; }
+.bsi [data-tool="cover-copy-compare"] { --jewel: #802d30 !important; --jewel-mid: #4c191b !important; --jewel-dk: #220b0c !important; --jewel-light: #f4afb1 !important; }
+.bsi [data-tool="act-sat-words"] { --jewel: #8f3254 !important; --jewel-mid: #5c1f35 !important; --jewel-dk: #32111d !important; --jewel-light: #f4afc8 !important; }
+.bsi [data-tool="self-check"] { --jewel: #653088 !important; --jewel-mid: #3e1c54 !important; --jewel-dk: #1f0e2a !important; --jewel-light: #d8aff4 !important; }
+.bsi [data-tool="plan-it"] { --jewel: #512d80 !important; --jewel-mid: #30194c !important; --jewel-dk: #150b22 !important; --jewel-light: #cdaff4 !important; }
+.bsi [data-tool="goal-obstacle"] { --jewel: #7a328f !important; --jewel-mid: #4e1f5c !important; --jewel-dk: #2a1132 !important; --jewel-light: #e3aff4 !important; }
+.bsi [data-tool="protect-work"] { --jewel: #772c7d !important; --jewel-mid: #451849 !important; --jewel-dk: #1d0a1f !important; --jewel-light: #efaff4 !important; }
+.bsi [data-tool="behavior-support"] { --jewel: #473088 !important; --jewel-mid: #2b1c54 !important; --jewel-dk: #160e2a !important; --jewel-light: #c1aff4 !important; }
+.bsi [data-tool="small-steps"] { --jewel: #82622b !important; --jewel-mid: #4e3a18 !important; --jewel-dk: #231a0b !important; --jewel-light: #f4daaf !important; }
+.bsi [data-tool="reset"] { --jewel: #775228 !important; --jewel-mid: #422d15 !important; --jewel-dk: #171007 !important; --jewel-light: #f4d3af !important; }
 .bsi li.tool-card { cursor: default; }
 /* Front page: a clear silver divide above the data, and everything on one computer screen without scrolling. */
 .bsi .entrance .ticker-section { border-top: 2px solid #b4bfca; border-image: linear-gradient(90deg, #6e7f90, #dce2ea 50%, #6e7f90) 1; }
@@ -254,14 +274,6 @@ body:has(.bsi) { background: #070b10; }
 .bsi li.tool-card img { grid-row: 1 / span 2; width: 84px; height: 84px; padding: 9px; object-fit: contain; border-radius: 50%; background: radial-gradient(ellipse at 40% 24%, #182530, #060b12 72%); border: 1px solid color-mix(in srgb, var(--jewel) 55%, #b7c6d5); box-shadow: inset 0 4px 12px #000c; }
 .bsi li.tool-card strong { align-self: end; font: 400 21px/1.2 Georgia, "Times New Roman", serif; color: #eaeff4; }
 .bsi li.tool-card span { align-self: start; margin-top: 4px; color: #dfe7ef; font-size: 14px; line-height: 1.45; }
-.bsi [data-tool="folding-in"], .bsi [data-tool="plan-it"] { --jewel: #3067aa !important; --jewel-mid: #154277 !important; --jewel-dk: #0b233f !important; }
-.bsi [data-tool="cover-copy-compare"], .bsi [data-tool="protect-work"] { --jewel: #287b62 !important; --jewel-mid: #145743 !important; --jewel-dk: #082e25 !important; }
-.bsi [data-tool="mixed-practice"], .bsi [data-tool="self-check"], .bsi [data-tool="goal-obstacle"] { --jewel: #8054ac !important; --jewel-mid: #55347c !important; --jewel-dk: #2a1c43 !important; }
-.bsi [data-tool="recall"] { --jewel: #a0495e !important; --jewel-mid: #763044 !important; --jewel-dk: #391521 !important; }
-.bsi [data-tool="fact-sprints"] { --jewel: #2d8191 !important; --jewel-mid: #185668 !important; --jewel-dk: #0b2b37 !important; }
-.bsi [data-tool="worked-examples"], .bsi [data-tool="act-sat-words"] { --jewel: #536ba6 !important; --jewel-mid: #314775 !important; --jewel-dk: #182642 !important; }
-.bsi [data-tool="word-parts"], .bsi [data-tool="reading-cards"] { --jewel: #378b79 !important; --jewel-mid: #1b5e4f !important; --jewel-dk: #0c3029 !important; }
-.bsi [data-tool="behavior-support"] { --jewel: #62518f !important; --jewel-mid: #433864 !important; --jewel-dk: #231e38 !important; }
 @media (max-width: 760px) {
   .bsi .center { background-image: linear-gradient(#080f1730, #080f1740), url("img/midnight/landing-mobile.webp"); background-size: cover; background-position: center bottom; padding-top: max(64px, 9svh); padding-bottom: 60px; }
   .bsi .top { font-size: 11px; letter-spacing: .08em; }
@@ -376,8 +388,3 @@ body:has(.bsi) { background: #070b10; }
 .bsi .tool-about dd { margin:0 0 12px; font-size:1rem; line-height:1.5; color:#eef3f7; }
 .bsi .tool-about .action { display:inline-flex; align-items:center; min-height:44px; }
 .bsi ul.tools-list:has(details[open]) { align-items:start; }
-.bsi [data-tool="maze"] { --jewel: #2d7955 !important; --jewel-mid: #17452f !important; --jewel-dk: #0c2519 !important; --jewel-light: #b8e7b9 !important; }
-.bsi [data-tool="reading-lessons"] { --jewel: #267f78 !important; --jewel-mid: #174a46 !important; --jewel-dk: #0c2826 !important; --jewel-light: #aee4d9 !important; }
-.bsi [data-tool="repeated-reading"] { --jewel: #2b64a3 !important; --jewel-mid: #193c61 !important; --jewel-dk: #0d2135 !important; --jewel-light: #a8d7ff !important; }
-.bsi [data-tool="small-steps"] { --jewel: #c38b2a !important; --jewel-mid: #4f3b18 !important; --jewel-dk: #2b200d !important; --jewel-light: #f5d38d !important; }
-.bsi [data-tool="reset"] { --jewel: #3088a4 !important; --jewel-mid: #18465f !important; --jewel-dk: #0d2634 !important; --jewel-light: #ade2f4 !important; }
